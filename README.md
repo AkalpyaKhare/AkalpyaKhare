@@ -75,30 +75,3 @@ Developing algorithmic reasoning, implementation efficiency and computational pr
 
 Exploring practical cybersecurity through interactive laboratories, focusing on Linux environments, network protocols, reconnaissance, vulnerability identification and defensive security concepts.
 
-## `07 // CURRENT ENGINEERING FOCUS`
-
-```text
-[01] Operating System Internals & Memory Management
-[02] Systems Programming & Modern C++
-[03] Compiler Design & Language Processing
-[04] Computer Architecture & Performance Analysis
-[05] Advanced Data Structures & Algorithms
-[06] Network Security & Protocol Analysis
-[07] Distributed Systems & Software Architecture
-[08] Open-Source Software Development
-```
-
-## `08 // ENGINEERING LOG`
-
-```yaml
-SYSTEMS_KNOWLEDGE     : DEVELOPING
-ALGORITHMIC_REASONING : ACTIVE
-SOFTWARE_ENGINEERING  : IN_PROGRESS
-SECURITY_EXPLORATION  : ONGOING
-PROJECT_DEVELOPMENT   : ACTIVE
-RESEARCH_INTERESTS    : EVOLVING
-
-[ END OF TRANSMISSION ]
-```
-
-`ACCESS GRANTED // UNDERSTAND THE SYSTEM. BUILD THE FUTURE.`
