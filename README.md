@@ -19,21 +19,6 @@ I primarily use C++ for algorithmic problem-solving and systems-oriented develop
 | **Developer Tools & Version Control** | Git, GitHub, Visual Studio Code, Command-Line Interface |
 | **Operating Systems & Systems Environment** | Linux, Shell Scripting, System Administration |
 
-## `03 // RESEARCH & TECHNICAL INTERESTS`
-
-| Research Domain | Technical Interests |
-|---|---|
-| **Operating Systems** | Process scheduling, concurrency, synchronization, kernel architecture and virtual memory management. |
-| **Systems Programming** | System calls, process management, memory allocation, low-level programming and resource management. |
-| **Computer Architecture** | Instruction pipelines, processor organization, cache coherence, memory hierarchy and performance optimization. |
-| **Compiler Design** | Lexical analysis, parsing, context-free grammars, abstract syntax trees and intermediate code generation. |
-| **Algorithms & Complexity** | Graph algorithms, dynamic programming, computational complexity, optimization and algorithm analysis. |
-| **Computer Networks** | TCP/IP architecture, socket programming, routing protocols, packet analysis and network communication. |
-| **Cybersecurity** | Memory safety, system vulnerabilities, access control, network security and defensive mechanisms. |
-| **Database Systems** | Relational algebra, query optimization, indexing structures, transaction processing and concurrency control. |
-| **Distributed Systems** | Distributed computing, inter-process communication, synchronization, fault tolerance and consistency models. |
-| **Software Engineering** | Software architecture, modular design, design patterns, version control and scalable application development. |
-
 ## `04 // PROJECTS & IMPLEMENTATION`
 
 Exploring Computer Science concepts through practical implementation, software development and independent engineering projects.
