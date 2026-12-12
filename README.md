@@ -2,20 +2,6 @@
 
 **Computer Science Undergraduate | Systems | Algorithms | Cybersecurity**
 
-```yaml
-┌──────────────────────────────────────────────────────────────┐
-│  IDENTITY      : AKALPYA KHARE                                │
-│  DOMAIN        : COMPUTER SCIENCE & ENGINEERING               │
-│  CORE FOCUS    : SYSTEMS / ALGORITHMS / COMPUTATIONAL THEORY  │
-│  EXPLORING     : OS INTERNALS / COMPILERS / SECURITY          │
-│  ENVIRONMENT   : LINUX                                        │
-│                                                               │
-│                                                               │
-└──────────────────────────────────────────────────────────────┘
-```
-
-## `01 // CORE`
-
 Computer Science undergraduate interested in the design, implementation and optimization of computing systems. My technical interests span operating systems, systems programming, algorithms, computer architecture and cybersecurity.
 
 I primarily use C++ for algorithmic problem-solving and systems-oriented development, alongside Flutter and web technologies. I am particularly interested in understanding how software interacts with hardware, how operating systems manage computational resources and how efficient algorithms influence system performance.
@@ -36,15 +22,16 @@ I primarily use C++ for algorithmic problem-solving and systems-oriented develop
 | **Software Engineering** | Software architecture, modular design, design patterns, version control and scalable application development. |
 
 ## `03 // TECHNICAL STACK`
-
-| Category | Technologies |
+| Technical Domain | Technologies & Technical Competencies |
 |---|---|
-| Programming Languages | C++, Python, Dart, JavaScript |
-| Frontend Development | HTML, CSS, React |
-| Application Development | Flutter |
-| Database | SQL |
-| Development Tools | Git, GitHub, VS Code |
-| Operating Environment | Linux |
+| **Programming Languages** | C, C++, Java, Python, JavaScript (ES6+), Dart, Rust |
+| **Frontend Engineering** | HTML5, CSS3, React.js, Component-Based UI Development |
+| **Backend Engineering** | Node.js, Express.js, FastAPI, RESTful API Design |
+| **Full-Stack Engineering** | MERN Stack, Client–Server Architecture, API Integration |
+| **Mobile Application Engineering** | Flutter, Cross-Platform Application Development |
+| **Database Systems & Cloud Services** | SQL, MongoDB, Firebase, Cloud Firestore, Database Integration |
+| **Developer Tools & Version Control** | Git, GitHub, Visual Studio Code, Command-Line Interface |
+| **Operating Systems & Systems Environment** | Linux, Shell Scripting, System Administration |
 
 ## `04 // PROJECTS & IMPLEMENTATION`
 
@@ -52,11 +39,11 @@ Exploring Computer Science concepts through practical implementation, software d
 
 **C++ AutoShell** — A command-line utility exploring shell-style command handling, filesystem operations, command history and modular command execution using C++.
 
+**Mini Compiler-Colla** — Implementation of lexical analysis, parsing, abstract syntax trees and intermediate code generation.
+
 **Flutter Application Development** — Cross-platform development involving widget architecture, reusable components, state management and persistent theme configuration.
 
 **Virtual Memory Simulator** *(Planned)* — Simulation of paging, virtual address translation, page faults and FIFO/LRU page replacement algorithms.
-
-**Mini Compiler** *(Planned)* — Implementation of lexical analysis, parsing, abstract syntax trees and intermediate code generation.
 
 **Network Packet Analyzer** *(Planned)* — Packet inspection, TCP/UDP header analysis and network traffic investigation.
 
