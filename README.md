@@ -1,6 +1,6 @@
 # `AKALPYA_KHARE.exe`
 
-**Computer Science Undergraduate | Systems | Algorithms | Cybersecurity**
+**Computer Science Undergraduate | Systems | Algorithms **
 
 Computer Science undergraduate interested in the design, implementation and optimization of computing systems. My technical interests span operating systems, systems programming, algorithms, computer architecture and cybersecurity.
 
@@ -18,33 +18,4 @@ I primarily use C++ for algorithmic problem-solving and systems-oriented develop
 | **Database Systems & Cloud Services** | SQL, MongoDB, Firebase, Cloud Firestore, Database Integration |
 | **Developer Tools & Version Control** | Git, GitHub, Visual Studio Code, Command-Line Interface |
 | **Operating Systems & Systems Environment** | Linux, Shell Scripting, System Administration |
-
-## `04 // PROJECTS & IMPLEMENTATION`
-
-Exploring Computer Science concepts through practical implementation, software development and independent engineering projects.
-
-**C++ AutoShell** — A command-line utility exploring shell-style command handling, filesystem operations, command history and modular command execution using C++.
-
-**Mini Compiler-Colla** — Implementation of lexical analysis, parsing, abstract syntax trees and intermediate code generation.
-
-**Flutter Application Development** — Cross-platform development involving widget architecture, reusable components, state management and persistent theme configuration.
-
-**Virtual Memory Simulator** *(Planned)* — Simulation of paging, virtual address translation, page faults and FIFO/LRU page replacement algorithms.
-
-**Network Packet Analyzer** *(Planned)* — Packet inspection, TCP/UDP header analysis and network traffic investigation.
-
-**Lightweight Database Engine** *(Future Exploration)* — Experimental implementation of record storage, indexing structures and basic query processing.
-
-## `05 // COMPETITIVE PROGRAMMING`
-
-Developing algorithmic reasoning, implementation efficiency and computational problem-solving through competitive programming.
-
-- **CodeChef:** [coder_akalpya](https://www.codechef.com/users/coder_akalpya) — Algorithmic problem-solving, C++ implementation and timed contests.
-- **LeetCode:** [akalpya_khare](https://leetcode.com/u/akalpya_khare/) — Data structures, algorithm optimization and complexity analysis.
-
-## `06 // CYBERSECURITY LAB`
-
-**TryHackMe:** [View Security Profile](https://tryhackme.com/p/Akalpyakhare)
-
-Exploring practical cybersecurity through interactive laboratories, focusing on Linux environments, network protocols, reconnaissance, vulnerability identification and defensive security concepts.
 
