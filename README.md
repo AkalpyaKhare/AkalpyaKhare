@@ -1,6 +1,6 @@
-# `AKALPYA_KHARE.exe`
+# `AKALPYA KHARE`
 
-**Computer Science Undergraduate | Systems | Algorithms **
+** Computer Science Undergraduate | Systems | Algorithms **
 
 Computer Science undergraduate interested in the design, implementation and optimization of computing systems. My technical interests span operating systems, systems programming, algorithms, computer architecture and cybersecurity.
 
