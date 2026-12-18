@@ -1,21 +1,26 @@
 # `AKALPYA KHARE`
 
- Computer Science Undergraduate | Systems | Algorithms 
+Computer Science undergraduate focused on understanding, designing, and optimizing computing systems. My technical interests lie at the intersection of **systems programming, operating systems, algorithms, computer architecture, and cybersecurity**.
 
-Computer Science undergraduate interested in the design, implementation and optimization of computing systems. My technical interests span operating systems, systems programming, algorithms, computer architecture and cybersecurity.
+I primarily work with **C and C++** for problem-solving and systems-oriented development, complemented by experience in Python, Flutter, and modern web technologies. I am particularly interested in understanding the interaction between software and hardware, operating system internals, memory management, computational efficiency, and the engineering principles behind reliable and high-performance software.
 
-I primarily use C++ for algorithmic problem-solving and systems-oriented development, alongside Flutter and web technologies. I am particularly interested in understanding how software interacts with hardware, how operating systems manage computational resources and how efficient algorithms influence system performance.
+## `01 // TECHNICAL STACK`
 
-
-## `02 // TECHNICAL STACK`
-| Technical Domain | Technologies & Technical Competencies |
+| Technical Domain | Technologies & Competencies |
 |---|---|
 | **Programming Languages** | C, C++, Java, Python, JavaScript (ES6+), Dart, Rust |
-| **Frontend Engineering** | HTML5, CSS3, React.js, Component-Based UI Development |
-| **Backend Engineering** | Node.js, Express.js, FastAPI, RESTful API Design |
-| **Full-Stack Engineering** | MERN Stack, Client–Server Architecture, API Integration |
-| **Mobile Application Engineering** | Flutter, Cross-Platform Application Development |
-| **Database Systems & Cloud Services** | SQL, MongoDB, Firebase, Cloud Firestore, Database Integration |
-| **Developer Tools & Version Control** | Git, GitHub, Visual Studio Code, Command-Line Interface |
-| **Operating Systems & Systems Environment** | Linux, Shell Scripting, System Administration |
+| **Systems & Core CS** | Data Structures & Algorithms, Operating Systems Fundamentals, Systems Programming, Linux, Shell Scripting |
+| **Frontend Engineering** | HTML5, CSS3, JavaScript, React.js, Responsive UI Development |
+| **Backend Engineering** | Node.js, Express.js, FastAPI, RESTful API Development |
+| **Full-Stack Development** | MERN Stack, Client–Server Architecture, API Integration |
+| **Mobile Development** | Flutter, Dart, Cross-Platform Application Development |
+| **Databases & Cloud** | SQL, MongoDB, Firebase, Cloud Firestore |
+| **Developer Tools** | Git, GitHub, VS Code, Linux CLI |
 
+## `02 // AREAS OF INTEREST`
+
+- **Operating Systems:** Process management, memory management, scheduling, and resource allocation.
+- **Systems Programming:** Low-level programming, system-level software, and performance optimization.
+- **Algorithms:** Algorithm design, complexity analysis, and efficient problem-solving.
+- **Computer Architecture:** Processor organization, memory hierarchy, and hardware–software interaction.
+- **Cybersecurity:** Computer security fundamentals, system vulnerabilities, and secure software development.
