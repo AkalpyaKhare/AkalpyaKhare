@@ -4,7 +4,7 @@ Computer Science undergraduate focused on understanding, designing, and optimizi
 
 I primarily work with **C and C++** for problem-solving and systems-oriented development, complemented by experience in Python, Flutter, and modern web technologies. I am particularly interested in understanding the interaction between software and hardware, operating system internals, memory management, computational efficiency, and the engineering principles behind reliable and high-performance software.
 
-## `01 // TECHNICAL STACK`
+## `01 TECHNICAL STACK`
 
 | Technical Domain | Technologies & Competencies |
 |---|---|
@@ -17,7 +17,7 @@ I primarily work with **C and C++** for problem-solving and systems-oriented dev
 | **Databases & Cloud** | SQL, MongoDB, Firebase, Cloud Firestore |
 | **Developer Tools** | Git, GitHub, VS Code, Linux CLI |
 
-## `02 // AREAS OF INTEREST`
+## `02 AREAS OF INTEREST`
 
 - **Operating Systems:** Process management, memory management, scheduling, and resource allocation.
 - **Systems Programming:** Low-level programming, system-level software, and performance optimization.
